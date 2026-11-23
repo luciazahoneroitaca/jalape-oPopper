@@ -9,3 +9,10 @@ __paycache__/
 *.pyc 
 *.py0
 *.pyd
+
+##cache de Ruff
+.ruff_cache/
+
+#archivos mkdocs
+site/
+
