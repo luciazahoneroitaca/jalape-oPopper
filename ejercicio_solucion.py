@@ -17,9 +17,16 @@ Example:
 
 
 def calcular_media(notas: Sequence[float]) -> float:
-   
+    """Caluclar la media de la nota de los alumnos.
+
+    Args:
+        notas: lista con las notas de los alumnos.
+
+    Returns:
+        una nota de tipo float
+    """
     if not notas:
-        raise ValueError("La lista de notas no puede estar vacía")
+            raise ValueError("La lista de notas no puede estar vacía")
     return round(sum(notas) / len(notas), 2)
 
 

@@ -16,3 +16,12 @@ __paycache__/
 #archivos mkdocs
 site/
 
+# Entorno virtual
+venv/
+.venv/
+
+# Resultados generados
+site/
+__pycache__/
+*.pyc
+.ruff_cache/
